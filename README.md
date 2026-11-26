@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg" />
-  <img src="assets/header-dark.svg" width="100%" alt="Muhammed Emre Eğer — Java Backend Developer, Full-Stack Ready. Builds secure, maintainable REST APIs with Spring Boot, Spring Security and PostgreSQL. Open to junior Java backend roles." />
+  <img src="assets/header-dark.svg" width="100%" alt="Muhammed Emre Eğer — Java Backend Developer, Full-Stack Ready. Builds secure, maintainable REST APIs with Spring Boot, Spring Security and PostgreSQL. Shipped Supplog, now building a reusable e-commerce backend template. Open to junior Java backend roles." />
 </picture>
 
 ### Hi, I'm a Java backend developer.
@@ -17,11 +17,12 @@ Computer Engineering graduate. I build the **server side of web apps**: APIs, lo
 | --- | --- |
 | **Looking for** | Junior Java Backend or backend-focused Full-Stack role |
 | **Main skills** | Java 21 · Spring Boot · Spring Security · PostgreSQL · REST APIs |
-| **Best example of my work** | [Supplog](#featured-project-supplog), a live app I built end to end |
+| **Best example of my work** | [Supplog](#featured-project-supplog), a completed, live app I built end to end |
+| **Currently building** | A reusable e-commerce backend template that can be adapted to any store. Private repository; happy to walk through it in an interview. |
 
 ## Featured project: Supplog
 
-A health-routine app I built **on my own, from the database to the interface**. It is live online.
+A health-routine app I built **on my own, from the database to the interface**. It is **completed** and live online.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/supplog-dark.svg" />
