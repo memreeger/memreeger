@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="t d">
-<title id="t">Supplog — supplement, medicine and routine tracking platform</title>
-<desc id="d">Spring Boot 4 backend with JWT and rotating refresh tokens, RBAC, ownership checks and supporter access scopes. Routine executions move from PENDING to COMPLETED, SKIPPED or MISSED after a configurable grace period. 13 REST API modules, admin audit log.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
+<title id="t">Supplog — a web app for tracking medicines, vitamins and supplements</title>
+<desc id="d">Supplog is live online. How it works: 1. add a medicine or vitamin with its dosage, 2. set a routine with a time and frequency, 3. check each dose off as taken, skipped or missed. It also includes secure sign-in, family supporters, an admin panel with an audit log, and e-mail password reset. Built with Java 21, Spring Boot, Spring Security, PostgreSQL, React, TypeScript and Docker.</desc>
 <style>
   .sans { font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
@@ -14,56 +14,34 @@
     <stop offset="0" stop-color="#22C55E"/>
     <stop offset="1" stop-color="#38BDF8"/>
   </linearGradient>
-  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto">
     <path d="M0 0L10 5L0 10z" fill="#94A3B8"/>
   </marker>
-  <clipPath id="card"><rect x="1" y="1" width="1198" height="498" rx="18"/></clipPath>
+  <clipPath id="card"><rect x="1" y="1" width="1198" height="598" rx="18"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
-  <rect width="1200" height="500" fill="#0D1117"/>
-  <circle cx="140" cy="40" r="360" fill="url(#glow)"/>
+  <rect width="1200" height="600" fill="#0D1117"/>
+  <circle cx="140" cy="40" r="380" fill="url(#glow)"/>
   <rect width="1200" height="4" fill="url(#bar)"/>
 </g>
-<rect x="1" y="1" width="1198" height="498" rx="18" fill="none" stroke="#263244" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="598" rx="18" fill="none" stroke="#263244" stroke-width="2"/>
 
-<!-- capsule mark -->
-<g transform="translate(76 66) rotate(-40)">
+<g transform="translate(76 70) rotate(-40)">
   <rect x="-24" y="-11" width="48" height="22" rx="11" fill="#161F2E" stroke="#22C55E" stroke-width="2"/>
   <path d="M0 -11H-13a11 11 0 0 0 0 22H0z" fill="#22C55E"/>
 </g>
-<text x="116" y="80" class="sans" font-size="38" font-weight="700" fill="#F1F5F9">Supplog</text>
-<rect x="990.4" y="52" width="153.6" height="28" rx="14" fill="#161F2E" stroke="#263244"/><text x="1002.4" y="70.5" class="mono" font-size="12" font-weight="600" fill="#94A3B8">ACTIVE DEVELOPMENT</text><rect x="913.6" y="52" width="66.8" height="28" rx="14" fill="#14532D" stroke="#22C55E"/><circle cx="929.6" cy="66" r="4" fill="#22C55E"/><text x="939.6" y="70.5" class="mono" font-size="12" font-weight="600" fill="#F1F5F9">LIVE</text>
+<text x="116" y="84" class="sans" font-size="40" font-weight="700" fill="#F1F5F9">Supplog</text>
+<rect x="944.4" y="50" width="199.6" height="32" rx="16" fill="#14532D"/><circle cx="962.4" cy="66" r="5" fill="#22C55E"/><text x="974.4" y="71" class="mono" font-size="14" fill="#F1F5F9">Status: live online</text><text x="1144" y="108" text-anchor="end" class="sans" font-size="15" fill="#94A3B8">Solo project · backend + frontend</text>
 
-<text x="56" y="132" class="sans" font-size="19" fill="#94A3B8">Routine tracking for medicines, vitamins and supplements,</text>
-<text x="56" y="160" class="sans" font-size="19" fill="#94A3B8">built around one everyday question:</text>
-<text x="56" y="194" class="sans" font-size="22" font-weight="600" fill="#F1F5F9">“Did I already take it today?”</text>
+<text x="56" y="152" class="sans" font-size="22" fill="#F1F5F9">A web app that helps people track their medicines, vitamins and supplements —</text>
+<text x="56" y="184" class="sans" font-size="22" fill="#F1F5F9">so they always know whether today’s dose has been taken.</text>
 
-<text x="56" y="250" class="mono" font-size="12.5" font-weight="600" letter-spacing="1.5" fill="#22C55E">ROUTINE EXECUTION LIFECYCLE</text>
+<text x="56" y="228" class="mono" font-size="14" font-weight="600" letter-spacing="1.5" fill="#22C55E">HOW IT WORKS</text>
+<rect x="56" y="244" width="328" height="92" rx="14" fill="#111827" stroke="#263244"/><circle cx="94" cy="290" r="18" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/><text x="94" y="296" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#F1F5F9">1</text><text x="128" y="284" class="sans" font-size="20" font-weight="600" fill="#F1F5F9">Add a medicine</text><text x="128" y="310" class="sans" font-size="16" fill="#94A3B8">or vitamin, with its dosage</text><line x1="392" y1="290" x2="426" y2="290" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/><rect x="436" y="244" width="328" height="92" rx="14" fill="#111827" stroke="#263244"/><circle cx="474" cy="290" r="18" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/><text x="474" y="296" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#F1F5F9">2</text><text x="508" y="284" class="sans" font-size="20" font-weight="600" fill="#F1F5F9">Set a routine</text><text x="508" y="310" class="sans" font-size="16" fill="#94A3B8">time + daily, weekly or monthly</text><line x1="772" y1="290" x2="806" y2="290" stroke="#94A3B8" stroke-width="2" marker-end="url(#arr)"/><rect x="816" y="244" width="328" height="92" rx="14" fill="#111827" stroke="#263244"/><circle cx="854" cy="290" r="18" fill="#14532D" stroke="#22C55E" stroke-width="1.5"/><text x="854" y="296" text-anchor="middle" class="sans" font-size="17" font-weight="700" fill="#F1F5F9">3</text><text x="888" y="284" class="sans" font-size="20" font-weight="600" fill="#F1F5F9">Check it off</text><text x="888" y="310" class="sans" font-size="16" fill="#94A3B8">taken, skipped or missed</text>
 
-<rect x="56" y="318" width="150" height="56" rx="12" fill="#111827" stroke="#263244"/>
-<text x="131" y="343" text-anchor="middle" class="sans" font-size="18" font-weight="600" fill="#F1F5F9">Routine</text>
-<text x="131" y="363" text-anchor="middle" class="mono" font-size="11.5" fill="#94A3B8">day · time · freq</text>
+<text x="56" y="376" class="mono" font-size="14" font-weight="600" letter-spacing="1.5" fill="#22C55E">ALSO INCLUDES</text>
+<rect x="56" y="392" width="260" height="100" rx="12" fill="#111827" stroke="#263244"/><text x="74" y="424" class="sans" font-size="18" font-weight="600" fill="#F1F5F9">Secure sign-in</text><text x="74" y="452" class="sans" font-size="15" fill="#94A3B8">sessions renew and can be</text><text x="74" y="474" class="sans" font-size="15" fill="#94A3B8">ended on every device</text><rect x="332" y="392" width="260" height="100" rx="12" fill="#111827" stroke="#263244"/><text x="350" y="424" class="sans" font-size="18" font-weight="600" fill="#F1F5F9">Family supporters</text><text x="350" y="452" class="sans" font-size="15" fill="#94A3B8">share chosen routines</text><text x="350" y="474" class="sans" font-size="15" fill="#94A3B8">with someone you trust</text><rect x="608" y="392" width="260" height="100" rx="12" fill="#111827" stroke="#263244"/><text x="626" y="424" class="sans" font-size="18" font-weight="600" fill="#F1F5F9">Admin panel</text><text x="626" y="452" class="sans" font-size="15" fill="#94A3B8">manage users, every change</text><text x="626" y="474" class="sans" font-size="15" fill="#94A3B8">logged with a reason</text><rect x="884" y="392" width="260" height="100" rx="12" fill="#111827" stroke="#263244"/><text x="902" y="424" class="sans" font-size="18" font-weight="600" fill="#F1F5F9">Password reset</text><text x="902" y="452" class="sans" font-size="15" fill="#94A3B8">by e-mail, single-use link</text><text x="902" y="474" class="sans" font-size="15" fill="#94A3B8">valid for 30 minutes</text>
 
-<line x1="208" y1="346" x2="254" y2="346" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
-
-<rect x="258" y="318" width="176" height="56" rx="12" fill="#111827" stroke="#FBBF24" stroke-width="1.5"/>
-<circle cx="280" cy="346" r="5" fill="#FBBF24"/>
-<text x="296" y="351.5" class="mono" font-size="16" font-weight="600" fill="#F1F5F9">PENDING</text>
-
-<path d="M436 346C478 346 476 290 516 290" fill="none" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
-<line x1="436" y1="346" x2="516" y2="346" stroke="#94A3B8" stroke-width="1.5" marker-end="url(#arr)"/>
-<path d="M436 346C478 346 476 402 516 402" fill="none" stroke="#94A3B8" stroke-width="1.5" stroke-dasharray="4 4" marker-end="url(#arr)"/>
-
-<rect x="520" y="270" width="196" height="40" rx="10" fill="#111827" stroke="#22C55E" stroke-width="1.5"/><circle cx="540" cy="290" r="5" fill="#22C55E"/><text x="556" y="295" class="mono" font-size="15" font-weight="600" fill="#F1F5F9">COMPLETED</text>
-<rect x="520" y="326" width="196" height="40" rx="10" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/><circle cx="540" cy="346" r="5" fill="#38BDF8"/><text x="556" y="351" class="mono" font-size="15" font-weight="600" fill="#F1F5F9">SKIPPED</text>
-<rect x="520" y="382" width="196" height="40" rx="10" fill="#111827" stroke="#F87171" stroke-width="1.5"/><circle cx="540" cy="402" r="5" fill="#F87171"/><text x="556" y="407" class="mono" font-size="15" font-weight="600" fill="#F1F5F9">MISSED</text>
-
-<text x="56" y="414" class="mono" font-size="12" fill="#94A3B8">missedAt = scheduledAt + grace</text>
-<text x="56" y="432" class="mono" font-size="12" fill="#94A3B8">(30m · 60m · 90m · 2h) → scheduler</text>
-
-<rect x="776" y="112" width="176" height="104" rx="12" fill="#111827" stroke="#263244"/><text x="794" y="154" class="sans" font-size="28" font-weight="700" fill="#F1F5F9">15 min</text><text x="794" y="180" class="sans" font-size="13.5" fill="#94A3B8">JWT access +</text><text x="794" y="198" class="sans" font-size="13.5" fill="#94A3B8">rotating refresh tokens</text><rect x="968" y="112" width="176" height="104" rx="12" fill="#111827" stroke="#263244"/><text x="986" y="154" class="sans" font-size="28" font-weight="700" fill="#F1F5F9">13</text><text x="986" y="180" class="sans" font-size="13.5" fill="#94A3B8">REST API modules,</text><text x="986" y="198" class="sans" font-size="13.5" fill="#94A3B8">user + admin</text><rect x="776" y="232" width="176" height="104" rx="12" fill="#111827" stroke="#263244"/><text x="794" y="274" class="sans" font-size="28" font-weight="700" fill="#F1F5F9">RBAC</text><text x="794" y="300" class="sans" font-size="13.5" fill="#94A3B8">ownership checks +</text><text x="794" y="318" class="sans" font-size="13.5" fill="#94A3B8">supporter access scopes</text><rect x="968" y="232" width="176" height="104" rx="12" fill="#111827" stroke="#263244"/><text x="986" y="274" class="sans" font-size="28" font-weight="700" fill="#F1F5F9">Audit</text><text x="986" y="300" class="sans" font-size="13.5" fill="#94A3B8">every admin write</text><text x="986" y="318" class="sans" font-size="13.5" fill="#94A3B8">logged with a reason</text>
-<rect x="776" y="352" width="368" height="72" rx="12" fill="#111827" stroke="#263244"/>
-<text x="794" y="378" class="mono" font-size="12" font-weight="600" letter-spacing="1.5" fill="#22C55E">DEPLOYED ON</text>
-<text x="794" y="404" class="sans" font-size="15" fill="#F1F5F9">Vercel <tspan fill="#94A3B8">(web)</tspan>  ·  Railway <tspan fill="#94A3B8">(API + PostgreSQL)</tspan></text>
-<rect x="56.0" y="444" width="78.6" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="95.3" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">Java 21</text><rect x="142.6" y="444" width="125.4" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="205.3" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">Spring Boot 4</text><rect x="276.0" y="444" width="141.0" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="346.5" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">Spring Security</text><rect x="425.0" y="444" width="141.0" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="495.5" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">JPA / Hibernate</text><rect x="574.0" y="444" width="102.0" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="625.0" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">PostgreSQL</text><rect x="684.0" y="444" width="70.8" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="719.4" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">Flyway</text><rect x="762.8" y="444" width="70.8" height="28" rx="14.0" fill="#161F2E" stroke="#263244"/><text x="798.2" y="462.7" text-anchor="middle" class="mono" font-size="13" fill="#F1F5F9">Docker</text>
+<text x="56" y="549" class="mono" font-size="14" font-weight="600" letter-spacing="1.5" fill="#22C55E">BUILT WITH</text>
+<rect x="220.0" y="528" width="82.8" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="261.4" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">Java 21</text><rect x="312.8" y="528" width="116.4" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="371.0" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">Spring Boot</text><rect x="439.2" y="528" width="150.0" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="514.2" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">Spring Security</text><rect x="599.2" y="528" width="108.0" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="653.2" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">PostgreSQL</text><rect x="717.2" y="528" width="66.0" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="750.2" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">React</text><rect x="793.2" y="528" width="108.0" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="847.2" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">TypeScript</text><rect x="911.2" y="528" width="74.4" height="32" rx="16.0" fill="#161F2E" stroke="#263244"/><text x="948.4" y="549.0" text-anchor="middle" class="mono" font-size="14" fill="#F1F5F9">Docker</text>
 </svg>
