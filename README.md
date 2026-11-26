@@ -34,6 +34,7 @@ A health-routine app I built **on my own, from the database to the interface**. 
 | --- | --- |
 | [**Try the live app ↗**](https://supplog.vercel.app/) | The working application |
 | [**Backend code ↗**](https://github.com/memreeger/supplog) | Java / Spring Boot API: **my main work, best place to review my code** |
+| [**Frontend code ↗**](https://github.com/memreeger/supplog-frontEnd) | React / TypeScript interface |
 
 **Behind the scenes**
 - **Secure login:** short-lived JWTs that renew automatically; reusing a stolen token closes the whole session.
@@ -79,16 +80,6 @@ flowchart LR
   </tr>
 </table>
 
-<details>
-<summary><b>GitHub activity stats</b> (click to open)</summary>
-<br />
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=memreeger&show_icons=true&hide=prs,issues&hide_title=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=0D1117&text_color=C9D1D9&icon_color=22C55E&title_color=22C55E" />
-    <img width="70%" src="https://github-readme-stats.vercel.app/api?username=memreeger&show_icons=true&hide=prs,issues&hide_title=true&hide_rank=true&include_all_commits=true&hide_border=true&bg_color=FFFFFF&text_color=334155&icon_color=15803D&title_color=15803D" alt="GitHub stats for memreeger: stars, commits and contributions" />
-  </picture>
-</p>
-</details>
 
 ---
 
