@@ -43,7 +43,6 @@ A health-routine app I built **on my own, from the database to the user interfac
 | --- | --- |
 | [**Try the live app ↗**](https://supplog.vercel.app/) | The working application. You can create an account and try it yourself. |
 | [**Backend code ↗**](https://github.com/memreeger/supplog) | Java and Spring Boot API. **This is my main work** and the best place to review my code. |
-| [**Frontend code ↗**](https://github.com/memreeger/supplog-frontEnd) | The React and TypeScript interface that talks to the API. |
 
 #### What I built
 
