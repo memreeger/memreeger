@@ -34,7 +34,6 @@ A health-routine app I built **on my own, from the database to the interface**. 
 | --- | --- |
 | [**Try the live app ↗**](https://supplog.vercel.app/) | The working application |
 | [**Backend code ↗**](https://github.com/memreeger/supplog) | Java / Spring Boot API: **my main work, best place to review my code** |
-| [**Frontend code ↗**](https://github.com/memreeger/supplog-frontEnd) | React / TypeScript interface |
 
 **Behind the scenes**
 - **Secure login:** short-lived JWTs that renew automatically; reusing a stolen token closes the whole session.
