@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="t d">
 <title id="t">Supplog — a web app for tracking medicines, vitamins and supplements</title>
-<desc id="d">Supplog is live online. How it works: 1. add a medicine or vitamin with its dosage, 2. set a routine with a time and frequency, 3. check each dose off as taken, skipped or missed. It also includes secure sign-in, family supporters, an admin panel with an audit log, and e-mail password reset. Built with Java 21, Spring Boot, Spring Security, PostgreSQL, React, TypeScript and Docker.</desc>
+<desc id="d">Supplog is completed and live online. How it works: 1. add a medicine or vitamin with its dosage, 2. set a routine with a time and frequency, 3. check each dose off as taken, skipped or missed. It also includes secure sign-in, family supporters, an admin panel with an audit log, and e-mail password reset. Built with Java 21, Spring Boot, Spring Security, PostgreSQL, React, TypeScript and Docker.</desc>
 <style>
   .sans { font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
@@ -31,7 +31,7 @@
   <path d="M0 -11H-13a11 11 0 0 0 0 22H0z" fill="#15803D"/>
 </g>
 <text x="116" y="84" class="sans" font-size="40" font-weight="700" fill="#0F172A">Supplog</text>
-<rect x="944.4" y="50" width="199.6" height="32" rx="16" fill="#DCFCE7"/><circle cx="962.4" cy="66" r="5" fill="#15803D"/><text x="974.4" y="71" class="mono" font-size="14" fill="#0F172A">Status: live online</text><text x="1144" y="108" text-anchor="end" class="sans" font-size="15" fill="#475569">Solo project · backend + frontend</text>
+<rect x="910.8" y="50" width="233.2" height="32" rx="16" fill="#DCFCE7"/><circle cx="928.8" cy="66" r="5" fill="#15803D"/><text x="940.8" y="71" class="mono" font-size="14" fill="#0F172A">Completed · live online</text><text x="1144" y="108" text-anchor="end" class="sans" font-size="15" fill="#475569">Solo project · backend + frontend</text>
 
 <text x="56" y="152" class="sans" font-size="22" fill="#0F172A">A web app that helps people track their medicines, vitamins and supplements —</text>
 <text x="56" y="184" class="sans" font-size="22" fill="#0F172A">so they always know whether today’s dose has been taken.</text>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
 <title id="t">Muhammed Emre Eğer — Java Backend Developer</title>
-<desc id="d">Java backend developer building secure, maintainable REST APIs with Spring Boot, Spring Security and PostgreSQL. Currently building Supplog. Open to junior Java backend roles.</desc>
+<desc id="d">Java backend developer building secure, maintainable REST APIs with Spring Boot, Spring Security and PostgreSQL. Shipped Supplog, now building a reusable e-commerce backend template. Open to junior Java backend roles.</desc>
 <style>
   .sans { font-family: 'IBM Plex Sans', -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
   .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace; }
@@ -40,18 +40,20 @@
 <circle cx="86" cy="300" r="5" fill="#22C55E"/>
 <text x="100" y="305" class="mono" font-size="14" fill="#F1F5F9">Open to Junior Java Backend roles</text>
 
-<rect x="700" y="56" width="436" height="236" rx="14" fill="#111827" stroke="#263244"/>
-<path d="M700 70a14 14 0 0 1 14-14h408a14 14 0 0 1 14 14v26H700z" fill="#161F2E"/>
-<line x1="700" y1="96" x2="1136" y2="96" stroke="#263244"/>
-<circle cx="724" cy="76" r="6" fill="#F87171"/>
-<circle cx="744" cy="76" r="6" fill="#FBBF24"/>
-<circle cx="764" cy="76" r="6" fill="#22C55E"/>
-<text x="1116" y="81" text-anchor="end" class="mono" font-size="13" fill="#94A3B8">Engineer.java</text>
-<text x="728" y="132" class="mono" font-size="16"><tspan fill="#FBBF24">@Service</tspan></text>
-<text x="728" y="160" class="mono" font-size="16"><tspan fill="#C084FC">public&#160;class&#160;</tspan><tspan fill="#F1F5F9">Engineer</tspan><tspan fill="#94A3B8">&#160;{</tspan></text>
-<text x="728" y="188" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;String&#160;</tspan><tspan fill="#F1F5F9">focus</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#22C55E">"secure&#160;REST&#160;APIs"</tspan><tspan fill="#94A3B8">;</tspan></text>
-<text x="728" y="216" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;String&#160;</tspan><tspan fill="#F1F5F9">building</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#22C55E">"Supplog"</tspan><tspan fill="#94A3B8">;</tspan></text>
-<text x="728" y="244" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;boolean&#160;</tspan><tspan fill="#F1F5F9">openToWork</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#38BDF8">true</tspan><tspan fill="#94A3B8">;</tspan></text>
-<text x="728" y="272" class="mono" font-size="16"><tspan fill="#94A3B8">}</tspan></text>
-<rect class="cursor" x="741.6" y="257" width="9" height="19" fill="#22C55E"/>
+<rect x="700" y="29" width="436" height="282" rx="14" fill="#111827" stroke="#263244"/>
+<path d="M700 43a14 14 0 0 1 14-14h408a14 14 0 0 1 14 14v26H700z" fill="#161F2E"/>
+<line x1="700" y1="69" x2="1136" y2="69" stroke="#263244"/>
+<circle cx="724" cy="49" r="6" fill="#F87171"/>
+<circle cx="744" cy="49" r="6" fill="#FBBF24"/>
+<circle cx="764" cy="49" r="6" fill="#22C55E"/>
+<text x="1116" y="54" text-anchor="end" class="mono" font-size="13" fill="#94A3B8">Engineer.java</text>
+<text x="728" y="105" class="mono" font-size="16"><tspan fill="#FBBF24">@Service</tspan></text>
+<text x="728" y="131" class="mono" font-size="16"><tspan fill="#C084FC">public&#160;class&#160;</tspan><tspan fill="#F1F5F9">Engineer</tspan><tspan fill="#94A3B8">&#160;{</tspan></text>
+<text x="728" y="157" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;String&#160;</tspan><tspan fill="#F1F5F9">focus</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#22C55E">"secure&#160;REST&#160;APIs"</tspan><tspan fill="#94A3B8">;</tspan></text>
+<text x="728" y="183" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;String&#160;</tspan><tspan fill="#F1F5F9">shipped</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#22C55E">"Supplog"</tspan><tspan fill="#94A3B8">;</tspan><tspan fill="#94A3B8">&#160;&#160;//&#160;live</tspan></text>
+<text x="728" y="209" class="mono" font-size="16"><tspan fill="#94A3B8">&#160;&#160;//&#160;reusable&#160;template&#160;for&#160;any&#160;store</tspan></text>
+<text x="728" y="235" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;String&#160;</tspan><tspan fill="#F1F5F9">building</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#22C55E">"E-Commerce&#160;API"</tspan><tspan fill="#94A3B8">;</tspan></text>
+<text x="728" y="261" class="mono" font-size="16"><tspan fill="#C084FC">&#160;&#160;boolean&#160;</tspan><tspan fill="#F1F5F9">openToWork</tspan><tspan fill="#94A3B8">&#160;=&#160;</tspan><tspan fill="#38BDF8">true</tspan><tspan fill="#94A3B8">;</tspan></text>
+<text x="728" y="287" class="mono" font-size="16"><tspan fill="#94A3B8">}</tspan></text>
+<rect class="cursor" x="741.6" y="272" width="9" height="19" fill="#22C55E"/>
 </svg>
